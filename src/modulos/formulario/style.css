@@ -1,0 +1,49 @@
+header{
+    text-align: center;
+    padding: 2% 0%;
+}
+
+div{
+    display: flex;
+    flex-direction: column;
+    width: 80vw;
+    height: 60vh;
+    margin: 0% 10%;
+    align-items: center;
+    background-color: cadetblue;
+}
+
+input{
+    margin: 20px 0;
+    font-size: 18pt;
+}
+
+button{
+    font-size: 18pt;
+    background-color: aqua;
+    margin-bottom: 15px;
+}
+
+h3{
+    font-size: 20pt;
+}
+
+.abaixo-peso {
+  color: gray;
+}
+
+.normal {
+  color: green;
+}
+
+.sobrepeso {
+  color: yellow;
+}
+
+.obesidade {
+  color: orange;
+}
+
+.obesidade-grave {
+  color: red;
+}
